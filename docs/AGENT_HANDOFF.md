@@ -43,6 +43,8 @@ The gitlinks and dependency document specify exact upstream revisions. Initializ
 
 ## Immediate assignment: prepare the bounded pilot
 
+For the owner's recollection of “clues” and a “formula framework,” see the [electron and historical leads review](../reviews/2026-12-11-electron-leads-review.md). It distinguishes pinned SEED leads and framework records from the preview of a new conversation. The full electron proposal and the identity of the earlier framework remain unresolved. Keep the electron thread exploratory under Q-0005 while preparing R01.
+
 Take the next open pilot question through **corpus design and protocol freeze**. The intended initial budget is approximately twenty to thirty equations distributed across oscillator, transport, atomic and AVED examples. This is a practical budget, not a census of physics or a statistical power claim. Adjust the allocation transparently before observing evaluation results.
 
 Produce the following artifacts within the repository's existing formats:
