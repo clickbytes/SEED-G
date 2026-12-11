@@ -49,6 +49,19 @@ flowchart TD
 
 The graph has four independent workstreams under one question. They must converge at review before any confirmatory execution. The six-edge path ends at readiness; the level-6 label preserves the sequence of later gates without adding a seventh graph edge or claiming that this hour completes them. The review labels are not votes: source evidence, physical interpretation, and software behavior remain separate.
 
+## Repository readiness snapshot
+
+This inventory is a feasibility check, not the R01 corpus. Each of the five family-specific source anchors below is marked `extract`; none is recorded as `fulltext`. The bootstrap manifest still has an empty `corpus_files` list.
+
+| Proposed family | Existing source anchor | Current reading level | Readiness implication |
+|---|---|---|---|
+| Oscillator / linear response | S-0003, Feynman I.23 | `extract` | A known oscillator fixture exists; it is not an independent holdout. |
+| Transport / balance | S-0004, Feynman II.12 (with II.3 sections) | `extract` | A known diffusion fixture exists; each additional law still needs its own locator and context review. |
+| Atomic scales / parameter accounting | S-0005, NIST DLMF 33.22; S-0006, CODATA 2022 | `extract` | These are starting references, not a populated list of eight cases. |
+| AVED / local expansion | S-0002, pinned AVED revision | `extract` | The inspected hypothesis and local double-zero proof are a candidate anchor; their conditions and scope still need case-level review. |
+
+The next inventory pass should select representative candidate equations and confirm each locator, meaning, units, regime, and assumptions against the exact extract read. Do not count the existing bootstrap graph fixtures as held-out corpus entries or use the existence of these source anchors to imply that the proposed 24 cases are ready.
+
 ## Timebox and outputs
 
 | Elapsed | Level(s) | Work and review question | Output / exit condition |
@@ -115,9 +128,15 @@ This first pass was checked against the current R01 draft, Q-0002, T-0002, I-000
 - **Follow-up review:** the reviewer confirmed the forward path is six edges (L0 to L6) and the author-choice → amendment → independent-review → freeze sequence is clear within the level-6 readiness continuation.
 - **Remaining:** T-0011 is still an author decision. This review covers the planning overlay only; it does not review a complete corpus, oracle, or final protocol.
 
+**R3 — 2026-12-11, independent read-only review of the readiness snapshot**
+
+- **No correction requested:** the reviewer confirmed the S-0002–S-0006 family anchors and their `extract` reading levels, the existing fixture wording, and the empty `corpus_files` list in the draft manifest. These remain feasibility anchors only; they do not complete or freeze the corpus.
+- **Remaining:** case-level locators and context reviews remain open as listed below.
+
 ## Current blockers after review R1
 
 - R01 corpus inventory and per-case source locators are not complete.
+- The current source anchors for all four proposed families are extracts; case-level locator and context review is still required, and no full-text reading is recorded for them.
 - The proposed 12 positive and 12 negative cases do not yet have a complete manifest or independent oracle.
 - Q-0002's semantic accept/reject operation is not defined; the structural validator alone cannot measure it.
 - Case-level observables and denominators for context, premise, provenance, and semantic-decision retention still need to be specified in the final protocol after T-0011 is resolved.
