@@ -103,6 +103,7 @@ No claim is derived yet.
 | Needs | Open |
 | --- | --- |
 | data (the project can do these unaided) | Q-0002 Can a typed multi-premise map retain known physical relations and reject misleading connections?<br>Q-0003 Which historical SEED candidate was recalled, and which inputs were hidden in its decoders?<br>Q-0004 Do shared typed rules reduce held-out description cost beyond simpler baselines?<br>Q-0005 Which observations can distinguish alternative microscopic descriptions with the same effective behavior?<br>T-0002 Curate and freeze the first equation corpus and control set<br>T-0003 Recover the historical seed and its decoder provenance<br>T-0004 Encode the scoped AVED relation and audit its assumptions<br>T-0005 Build the atomic parameter and measurement provenance case<br>T-0006 Implement only the symbolic checks required by the frozen pilot<br>T-0007 Review prior art and define a matched baseline before claiming methodological novelty<br>T-0008 Design held-out generator evaluation after the instrument pilot<br>T-0009 Build an explorer only after the graph contract is stable<br>T-0010 Evaluate a MATTER adapter only for a concrete provenance query |
+| author | T-0011 Choose R01's operational candidate and acceptance scope |
 
 ## Recent versions
 

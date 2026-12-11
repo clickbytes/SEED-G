@@ -13,7 +13,7 @@ The state of the project in computed numbers, for a reviewer or an agent that st
 | Decisions | 3 in force, 0 superseded |
 | Iterations | 1: 1 planned |
 | Sources | 12: 2 abstract, 10 extract |
-| Open tasks | 9, of which 0 wait for a decision or for someone outside |
+| Open tasks | 10, of which 1 wait for a decision or for someone outside |
 | Changes, by the way each cut | 0 against, 0 for, 5 neutral |
 
 ## What has been overturned
@@ -40,7 +40,7 @@ Nothing yet.
 
 ## What waits for a decision or for someone outside
 
-Nothing.
+- [T-0011](../tasks/T-0011.md) · decide · needs author · Choose R01's operational candidate and acceptance scope
 
 ## Latest released changes
 
