@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+title: "SEED-G: Generative Genealogy of Physical Laws"
+message: "Exploratory research scaffold, not peer reviewed. Cite a commit for this unreleased draft; cite a version tag after a release."
+type: software
+abstract: >-
+  A research compendium and typed graph instrument for mapping physical laws,
+  quantities, contexts and observations, separating derivations from analogies,
+  and auditing independent inputs and decoder costs in proposed generators.
+authors:
+  - family-names: "Potępa"
+    given-names: "Paweł"
+repository-code: "https://github.com/clickbytes/SEED-G"
+license: CC0-1.0
+version: "0.1.0"

@@ -1,0 +1,18 @@
+{
+  "schema_version": "seed-g.experiment/1",
+  "experiment": "R01",
+  "state": "draft",
+  "question": "Q-0002",
+  "iteration": "I-0001",
+  "plan": "experiments/R01/PLAN.md",
+  "freeze_commit": null,
+  "candidate_commit": null,
+  "corpus_files": [],
+  "input_sha256": {},
+  "environment_lock_sha256": null,
+  "command": null,
+  "random_seed": null,
+  "randomness": "Not yet specified; final protocol must state deterministic or give a seed.",
+  "results": null,
+  "note": "No confirmatory run; known bootstrap fixtures are not blind holdout evidence."
+}

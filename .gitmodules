@@ -1,0 +1,6 @@
+[submodule "related/SEED"]
+	path = related/SEED
+	url = https://github.com/clickbytes/SEED.git
+[submodule "related/AVED"]
+	path = related/AVED
+	url = https://github.com/clickbytes/AVED.git

@@ -1,0 +1,42 @@
+{
+  "schema_version": "seed-g.integrations/1",
+  "updated": "2026-12-11",
+  "template": {
+    "repository": "clickbytes/research-boilerplate",
+    "commit": "6a4b5c47813bae2562486289996d2f348b4a77fe",
+    "mode": "instantiated_template",
+    "note": "Local research framework; not a runtime submodule."
+  },
+  "submodules": [
+    {
+      "path": "related/SEED",
+      "repository": "clickbytes/SEED",
+      "url": "https://github.com/clickbytes/SEED.git",
+      "commit": "69425004d1baec92c87928e0598b3451e6bcff36",
+      "role": "predecessor_methods_corpus_and_decoder_history",
+      "runtime_required": false
+    },
+    {
+      "path": "related/AVED",
+      "repository": "clickbytes/AVED",
+      "url": "https://github.com/clickbytes/AVED.git",
+      "commit": "d17643a4955079bcaeb43b0497193840912726e8",
+      "role": "conditional_criticality_case_study",
+      "runtime_required": false
+    }
+  ],
+  "conditional": [
+    {
+      "repository": "clickbytes/dessert",
+      "mode": "transitive_only_when_needed",
+      "path": "related/AVED/related/dessert",
+      "pin_source": "The gitlink recorded in the pinned AVED tree, not the current branch.",
+      "trigger": "A registered AVED reproduction task requires the numerical engine."
+    },
+    {
+      "repository": "clickbytes/MATTER",
+      "mode": "reference_only",
+      "trigger": "A concrete contextual-ledger adapter is compared with a direct baseline before adding a gitlink."
+    }
+  ]
+}
