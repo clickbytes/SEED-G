@@ -21,6 +21,12 @@ The bootstrap pins SEED at `69425004d1baec92c87928e0598b3451e6bcff36` and AVED a
 
 MATTER is a reference candidate, not an installed runtime dependency. No circular graph of optional projects is initialized automatically. SEED-G can build, validate its records, and run its graph fixtures with all submodule working directories absent.
 
+## Coordinated development
+
+Selected submodules can evolve alongside SEED-G under [D-0004](../decisions/D-0004.md). For each joint change, record the upstream deliverable, the SEED-G integration point, and the check in each repository. Develop on separate branches under each repository's rules. Before publishing a SEED-G pin, verify that the upstream commit is available to contributors and CI, then update the gitlink and manifest together and run the integration checks. Frozen experiments retain their original revisions.
+
+GERG is permanently frozen. Cite it only as a read-only source at a fixed revision. Exclude it from the submodule list and from all development and update workflows, including automatic updates.
+
 ## Why research-boilerplate is not another runtime submodule
 
 This repository was instantiated from [research-boilerplate](https://github.com/clickbytes/research-boilerplate) at `6a4b5c47813bae2562486289996d2f348b4a77fe`, using its `init.py` naming and example-removal procedure. The record framework is local project infrastructure. Keeping a second runtime copy as a submodule would obscure which validators and templates govern this project.

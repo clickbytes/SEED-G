@@ -1,5 +1,7 @@
 # Roadmap and completion gates
 
+The [programme work graph](WORK_GRAPH.md) maps R00–R10, the first-wave tasks, and coordinated submodule work to the milestones below.
+
 ## Two tracks of progress
 
 SEED-G has an engineering track and a scientific track. A working loader, graph validator or diagram exporter is an engineering result. A verified relation between known equations is a mathematical result within stated assumptions. A successful independent physical prediction requires an additional empirical evaluation.

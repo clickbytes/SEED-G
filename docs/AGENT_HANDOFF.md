@@ -15,6 +15,7 @@ The project permits several independent families. A single common root, the nonf
 3. Read [HYPOTHESIS.md](../HYPOTHESIS.md), [PROBLEM.md](PROBLEM.md), [DATA_MODEL.md](DATA_MODEL.md) and [RESEARCH_PROTOCOL.md](RESEARCH_PROTOCOL.md).
 4. Read [WORKFLOW.md](WORKFLOW.md), [STACK.md](STACK.md) and [SUBMODULES.md](SUBMODULES.md) for the commands, environment and dependency boundaries.
 5. Use `python research.py context ID` for the actual records involved. Open upstream files only as required by the chosen question.
+6. Use the [programme work graph](WORK_GRAPH.md) for cross-task dependencies and the [R01 preparation notes](../experiments/R01/PREPARATION.md) for the current draft comparison and known examples.
 
 The bootstrap includes a record framework, a graph contract and known instrument examples. Determine the exact implemented status from the current brief and tests. Do not infer completion of a scientific benchmark from the existence of files or a green structural validator.
 
@@ -41,11 +42,15 @@ The owner recalls an earlier promising candidate and an incomplete list of rough
 
 The gitlinks and dependency document specify exact upstream revisions. Initialize direct dependencies selectively; do not recursively clone every upstream relationship. Any further engine or physical-domain project needs a concrete use case and interface before becoming a required dependency.
 
+Follow [D-0004](../decisions/D-0004.md) when a concrete task requires concurrent work in a submodule. Record the upstream deliverable, the SEED-G integration point and the checks for each. GERG is permanently frozen and may be cited only as a read-only source at a fixed revision.
+
 ## Immediate assignment: prepare the bounded pilot
 
 For the owner's recollection of “clues” and a “formula framework,” see the [electron and historical leads review](../reviews/2026-12-11-electron-leads-review.md). It distinguishes pinned SEED leads and framework records from the preview of a new conversation. The full electron proposal and the identity of the earlier framework remain unresolved. Keep the electron thread exploratory under Q-0005 while preparing R01.
 
 Take the next open pilot question through **corpus design and protocol freeze**. The intended initial budget is approximately twenty to thirty equations distributed across oscillator, transport, atomic and AVED examples. This is a practical budget, not a census of physics or a statistical power claim. Adjust the allocation transparently before observing evaluation results.
+
+While T-0011 awaits the author's evaluator choice, advance source inventory and draft case design in T-0002. Apply the choice before independent review and freeze. The known diffusion rehearsal and the historical SEED trace are development material. The AVED remainder control is a candidate for review under T-0004.
 
 Produce the following artifacts within the repository's existing formats:
 
