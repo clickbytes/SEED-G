@@ -1,5 +1,7 @@
 # Architecture and information flow
 
+> Planned extension: maintain research scheduling metadata separately from physical dependency graphs; candidate and experiment sidecars are described in [CANDIDATE_INTERCHANGE.md](CANDIDATE_INTERCHANGE.md). This does not change the implemented graph contract.
+
 SEED-G represents how models use information and how relations between models are justified. It does not impose a universal physical root. The minimal object vocabulary is **law**, **quantity**, **condition**, and **observation**; source records and named contexts give these objects their meaning.
 
 ```mermaid

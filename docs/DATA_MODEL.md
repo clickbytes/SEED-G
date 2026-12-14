@@ -1,5 +1,7 @@
 # Graph data model and executable contract
 
+> The current schema remains unchanged. Candidate, parameter-ledger, calibration and experiment metadata are proposed as separate versioned sidecars in [CANDIDATE_INTERCHANGE.md](CANDIDATE_INTERCHANGE.md).
+
 The graph instrument records equations, quantities, contexts and observations with
 typed relations. It validates **document structure and declared safeguards**. It
 does not prove an equation, certify its provenance, discover a generator or

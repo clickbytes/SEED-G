@@ -1,5 +1,7 @@
 # Roadmap and completion gates
 
+> M4/M5 extension: implement candidate/experiment sidecars and scoped UV development cases according to [candidate interchange](CANDIDATE_INTERCHANGE.md), only after the existing R01 gates. No milestone is completed by this documentation.
+
 ## Two tracks of progress
 
 SEED-G has an engineering track and a scientific track. A working loader, graph validator or diagram exporter is an engineering result. A verified relation between known equations is a mathematical result within stated assumptions. A successful independent physical prediction requires an additional empirical evaluation.

@@ -1,5 +1,7 @@
 # Submodules, upstream provenance, and integration boundaries
 
+> The 2026-12-14 SEED scope update is available at commit `8bc0befd4c154d0a95ac3eb1b4a6698c704d779c`. The existing gitlinks and integration manifest are deliberately unchanged pending review and reproduction; do not introduce a reverse SEED-G submodule.
+
 ## Active direct submodules
 
 The authoritative pin list is [integrations/manifest.json](../integrations/manifest.json). Gitlinks in the repository tree and `.gitmodules` must agree with it. The repositories are source and evidence inputs; importing their documentation does not reproduce their results.

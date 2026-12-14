@@ -1,5 +1,7 @@
 # SEED-G: the research formulation
 
+> Scope clarification (2026-12-14): SEED-I (parameters), SEED-II (laws and parameters) and SEED-III (geometry and histories) are candidate scopes, not assumed outcomes. See [candidate interchange](docs/CANDIDATE_INTERCHANGE.md).
+
 **Version:** 0.1.0
 
 **Status:** exploratory research scaffold. Public repository; no peer review or new physical result is claimed.

@@ -1,5 +1,7 @@
 # Research protocol
 
+> Additional proposed controls: distinguish calibration/validation/reserved targets, trace matching inputs, count model-selection and decoder information, and scope negative evidence. See [candidate interchange](CANDIDATE_INTERCHANGE.md).
+
 ## Scope and status
 
 This protocol governs experiments on equation relationships, independent inputs and candidate generators. Repository and record procedures remain defined by [AGENTS.md](../AGENTS.md). The scientific question is defined in [PROBLEM.md](PROBLEM.md).
