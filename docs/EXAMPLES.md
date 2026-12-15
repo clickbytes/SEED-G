@@ -197,3 +197,7 @@ SEED-G should let a reader ask both “what premises justify this equation?” a
 These examples motivate representation requirements: explicit domains, joint premises, distinct quantity roles, parameter provenance, and different relationship types. The equations alone do not establish a universal family tree or identify a minimal physical seed.
 
 Their practical use is to construct inspectable controls, then ask whether the same representation and verification procedure works on an additional family. The controlled evaluation process is specified in [RESEARCH_PROTOCOL.md](RESEARCH_PROTOCOL.md).
+
+### Related external research intake (2026-12-15)
+
+[Middle Ground / Pressure research note](middle-ground-pressure-intake.md): exploratory external evidence, constraints, negative results and proposed follow-up; no new native claim or completed gate.
