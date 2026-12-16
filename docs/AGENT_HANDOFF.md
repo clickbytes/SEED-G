@@ -85,3 +85,7 @@ Respect the active branch and record reservations. One coordinator owns record c
 Lead with what was established or remains unresolved. Then report the affected records, source revisions, commands actually run and observed outcomes, limits of the evidence, and one recommended next question. Report a missing calculation as missing, a failed test as failed, and an inconclusive analysis as inconclusive. Keep software readiness separate from claims about physics.
 
 Successful completion of this assignment prepares a defensible pilot. It does not establish a universal SEED, eliminate a field, or validate every physical equation represented in the atlas.
+
+## Proposed follow-up: physical sector separation
+
+Read [PSS](physical-sector-separation.md) after the R01 pilot. Attach it to Q-0003/Q-0004/Q-0005 with the normal record workflow; preserve the R01 freeze and generated files. It proposes a finite cross-sector test, not a result or new formulation.
