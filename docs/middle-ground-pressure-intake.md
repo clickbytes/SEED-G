@@ -29,3 +29,7 @@ For any real symmetric bilinear form B, expansion of B(x+y,x+y) creates the mixe
 Check that removing the orientation edge makes the four-body answer ambiguous. Record the alternative three-line scalar reconstruction as a distinct input budget. See relativity/README.md and acceleration/segments.md. Keep the existing pilot corpus and frozen predictions unchanged.
 
 **Evidence status.** Imported reference only. Reproduction in the source package does not confer native validation, independent peer review or release status. No accepted claim, version or runtime behaviour changes.
+
+## Relational mechanism intake (2026-12-19)
+
+See [typed dependencies and evidence intake](middleground-relational-intake.md) for conditional entropy/CSG derivations, geometry-versus-transport distinctions and observation-equivalence controls.

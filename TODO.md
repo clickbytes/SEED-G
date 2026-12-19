@@ -19,6 +19,7 @@ Generated from the task records in `tasks/`. A task is made with `python researc
 - [T-0008](tasks/T-0008.md) · Design held-out generator evaluation after the instrument pilot · needs data · raised in 0.1.0
 - [T-0009](tasks/T-0009.md) · Build an explorer only after the graph contract is stable · needs data · raised in 0.1.0
 - [T-0010](tasks/T-0010.md) · Evaluate a MATTER adapter only for a concrete provenance query · needs data · raised in 0.1.0
+- [T-0013](tasks/T-0013.md) · Validate typed MIDDLEGROUND mechanism and identifiability intake · needs data · raised in 0.1.0
 
 ## Work that needs someone or something outside
 
