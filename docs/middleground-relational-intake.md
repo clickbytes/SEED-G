@@ -18,3 +18,5 @@ The imported relations are a known-outcome fixture for Q-0002 and Q-0005, not a 
 ## MG-REL-02 follow-up
 
 [First-session typed relations and evidence](mg-rel-02-session-01.md) adds the scoped G1 stability gate, negative matched matter-improvement result, sign cycle, reversible reservoir, linearized unequal rates and version-sensitive observation sampling. Native fixtures remain pending.
+
+[Permanent findings register](../FINDINGS.md) indexes this source intake and the native records.
