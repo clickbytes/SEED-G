@@ -1,0 +1,103 @@
+{
+  "schema": "seed-g.candidate-intake/0.1",
+  "status": "proposed_fixture",
+  "source_manifest_sha256": "0d112137e2b24c9ffce5d688fbb0326e9cbe67d52e211dce62895b720caaabdc",
+  "purpose": "MG-REL-02 scoped known-outcome fixture for Q-0002/Q-0005/T-0013; not native graph acceptance",
+  "relations": [
+    {
+      "id": "MG2-G1",
+      "relationship": "computed",
+      "and_premises": [
+        "supplied asynchronous D grammar",
+        "predeclared histories 31\u201336",
+        "degree preserving perturbation",
+        "size volume spectral projector and matched controls"
+      ],
+      "conclusion": "finite stable geometry screen 4/6",
+      "source_path": "docs/material-time/mg-next/MG2-01/G1.md",
+      "source_sha256": "23bf4f75685edd2d88a45e0d2dad5535298027ae9a8abcf9cf611ec5e518af71"
+    },
+    {
+      "id": "MG2-LOCAL",
+      "relationship": "conditional_derivation",
+      "and_premises": [
+        "fixed terminals",
+        "two-sector edge energy",
+        "equal gadget prior"
+      ],
+      "conclusion": "local partition-dependent topology preference",
+      "source_path": "docs/material-time/mg-next/MG2-02/READOUT.md",
+      "source_sha256": "9be60dcb955288ff158a8da0868d0cb27861b0c1bcf24b5b7cf9cad9da11905c"
+    },
+    {
+      "id": "MG2-G2",
+      "relationship": "scoped_exclusion",
+      "and_premises": [
+        "C1 and C2 blockwise matched composition",
+        "eight independent paired histories",
+        "frozen +0.10 F64 threshold"
+      ],
+      "conclusion": "threshold fails in tested growth and robustness branches",
+      "source_path": "docs/material-time/mg-next/MG2-03/READOUT.md",
+      "source_sha256": "ec4fd0aa4f132990f1c41ae822506f43f42d882e73cf1dd2c3fc2d2f1b1f1ce0"
+    },
+    {
+      "id": "MG2-SIGN",
+      "relationship": "conditional_derivation",
+      "and_premises": [
+        "nonzero Hamiltonian edges",
+        "closed cycle",
+        "negative cycle product"
+      ],
+      "conclusion": "diagonal unitary rephasing cannot remove sign cycle",
+      "source_path": "docs/material-time/mg-next/MG2-04/READOUT.md",
+      "source_sha256": "97600171f862b139c42b63fa037df4111f145238b22b94cf1d65be5d2c4b2b04"
+    },
+    {
+      "id": "MG2-RESERVOIR",
+      "relationship": "conditional_derivation",
+      "and_premises": [
+        "degree-preserving local switch",
+        "fixed q and p",
+        "central energy store debit by field energy change",
+        "invertible store transfer",
+        "nonnegative store"
+      ],
+      "conclusion": "accepted local operation preserves total energy and is reversible",
+      "source_path": "docs/material-time/mg-next/MG2-06/READOUT.md",
+      "source_sha256": "f092de0eb1cd8cdb0b5f09a971fc8e17bb177d778505799846a8a0f3039af77e"
+    },
+    {
+      "id": "MG2-HARMONIC",
+      "relationship": "conditional_derivation",
+      "and_premises": [
+        "degree mass matrix",
+        "zero field background",
+        "quartic coupling",
+        "Js=1 and Jt=4"
+      ],
+      "conclusion": "two positive linearized frequency branches have ratio 2",
+      "source_path": "docs/material-time/mg-next/MG2-07/READOUT.md",
+      "source_sha256": "db5f20acc88c65c3dde7f90d3f69ba813092fff5827593ea37c6551661d6aed1"
+    },
+    {
+      "id": "MG2-SAMPLER",
+      "relationship": "computed",
+      "and_premises": [
+        "same supplied probabilities",
+        "same first twenty raw outputs",
+        "two specified NumPy versions"
+      ],
+      "conclusion": "sampled observations differ while archived aggregate is preserved",
+      "source_path": "docs/material-time/mg-next/MG2-08/READOUT.md",
+      "source_sha256": "5a29b2ac743a650ca33e21e375ef919acd72a0d355b75c8403b3f5e594ad340a"
+    }
+  ],
+  "negative_controls": [
+    "G1 does not establish physical spacetime",
+    "local topology preference does not establish beneficial geometry",
+    "finite signed interference does not establish large scale propagation",
+    "exact local reservoir balance does not establish numerical integration accuracy",
+    "locked environment reproduction does not establish physical calibration"
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "schema": "seed-g.candidate-intake/0.1",
+  "status": "proposed_fixture",
+  "source_manifest_sha256": "9fbd67941f208ea970d08d7e19976967dc17001b9893fd9250a0f9033075b7b6",
+  "purpose": "candidate typed relations for Q-0002 and Q-0005; separate from accepted physical graph schema",
+  "relations": [
+    {
+      "id": "MG-ENTROPY",
+      "relationship": "conditional_derivation",
+      "and_premises": [
+        "full connected k-regular graph basis",
+        "k>=3 fixed",
+        "intensive inverse temperature",
+        "Hamiltonian spectral width O(n)",
+        "hyperfinite target family"
+      ],
+      "conclusion": "vanishing geometric occupation",
+      "source_path": "docs/material-time/hyperfinite-entropy-bound.md",
+      "source_sha256": "cb6dbb35d23a2b193d3c62fa2faaa494edef6d27840b2ee60a38cc78d95c718f"
+    },
+    {
+      "id": "MG-PREP",
+      "relationship": "conditional_derivation",
+      "and_premises": [
+        "same geometric rank fraction",
+        "initial entropy deficit O(n)",
+        "unitary evolution with bounded reservoir"
+      ],
+      "conclusion": "vanishing occupation; entropy-export bound",
+      "source_path": "docs/material-time/relational-state-entropy-bound.md",
+      "source_sha256": "298cdc947961ae6376c6a26ce2b3024138b1d1d544fbd2b1bea76d9340dbdebc"
+    },
+    {
+      "id": "MG-CSG",
+      "relationship": "conditional_derivation",
+      "and_premises": [
+        "fixed Gaussian coupling gamma>0",
+        "uniform selected subset",
+        "independent birth randomness"
+      ],
+      "conclusion": "r-chain limit exp(-gamma*r*(r-1)/2)",
+      "source_path": "docs/material-time/causal-csg-logarithmic-limit.md",
+      "source_sha256": "f4144cd9be6d4a6c31d1e4889f5d3860b86d0cbda821b029f1907ad94a3d85f4"
+    },
+    {
+      "id": "MG-CSG-NULL",
+      "relationship": "scoped_exclusion",
+      "and_premises": [
+        "MG-CSG",
+        "1+1 diamond pair fraction 1/2",
+        "1+1 diamond triple fraction 1/6"
+      ],
+      "conclusion": "no gamma fits both asymptotic fractions",
+      "source_path": "docs/material-time/causal-csg-logarithmic-limit.md",
+      "source_sha256": "f4144cd9be6d4a6c31d1e4889f5d3860b86d0cbda821b029f1907ad94a3d85f4"
+    },
+    {
+      "id": "MG-GRAMMAR",
+      "relationship": "computed",
+      "and_premises": [
+        "specified bounded-degree gadget",
+        "uniform asynchronous replacement",
+        "held-out graph histories"
+      ],
+      "conclusion": "finite spectral persistence and conditional anomalous transport",
+      "source_path": "docs/material-time/grammar-spectral-order-readout.md",
+      "source_sha256": "c4a22e2e8641e2bd9d50796e9ece4c3a84ae9bbf0540c34e9f5ad19b7f534e8a"
+    },
+    {
+      "id": "MG-TRANSPORT",
+      "relationship": "computed",
+      "and_premises": [
+        "MG-GRAMMAR",
+        "supplied normalized-Laplacian harmonic operator",
+        "three independent histories"
+      ],
+      "conclusion": "finite z proxy D about 1.52, T about 2.11",
+      "source_path": "docs/material-time/grammar-transport-readout.md",
+      "source_sha256": "827daf9bae22cf39bb6c85a451ef9ab268c605abc0ffa86aebc888154ce827c1"
+    },
+    {
+      "id": "MG-CLOCK",
+      "relationship": "exact_equivalence",
+      "and_premises": [
+        "known 1+1 conformal chart",
+        "free event density",
+        "common unknown clock gain"
+      ],
+      "conclusion": "constant conformal-scale compensation leaves observations invariant",
+      "source_path": "docs/material-time/clock-volume-tomography-readout.md",
+      "source_sha256": "27fce11fcf7bc4403fe36910133587b15753a40808a4f22e7f3cdebed78b534b"
+    },
+    {
+      "id": "MG-RANK",
+      "relationship": "local_identifiability",
+      "and_premises": [
+        "MG-CLOCK",
+        "six specified basis functions",
+        "segmented path traces",
+        "independent gain or density anchor"
+      ],
+      "conclusion": "local rank 13/13 in stated joint model",
+      "source_path": "docs/material-time/clock-volume-tomography-readout.md",
+      "source_sha256": "27fce11fcf7bc4403fe36910133587b15753a40808a4f22e7f3cdebed78b534b"
+    }
+  ],
+  "negative_controls": [
+    "spectral plateau does not imply Lorentz symmetry",
+    "identical graph probability does not imply identical quantum state",
+    "configuration-space gap does not imply physical particle mass",
+    "local rank does not imply global identifiability",
+    "fixed-family trace preference does not imply full-ensemble concentration"
+  ],
+  "status_note": "No native claim or model genealogy mutation; source results reused with explicit scope."
+}
